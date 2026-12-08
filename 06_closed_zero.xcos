@@ -1,0 +1,1836 @@
+<?xml version="1.0" ?>
+<XcosDiagram debugLevel="0" finalIntegrationTime="12.0" integratorAbsoluteTolerance="1.0E-10" integratorRelativeTolerance="1.0E-9" toleranceOnTime="1.0E-10" maxIntegrationTimeInterval="100001.0" maximumStepSize="0.02" realTimeScaling="0.0" solver="1.0" background="-1" gridEnabled="1" title=""><!--Xcos - 2.0 - scilab-2027.0.0  - 20261015 1418-->
+  <Array as="context" scilabClass="String[]"></Array>
+  <mxGraphModel as="model">
+    <root>
+      <mxCell id="0:1:0"/>
+      <mxCell id="0:2:0" parent="0:1:0"/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d7e" parent="0:2:0" interfaceFunctionName="STEP_FUNCTION" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="csuper" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="21.0" y="48.0" width="45.0" height="40.0"/>
+        <SuperBlockDiagram as="child" background="-1" gridEnabled="1" title="">
+          <Array as="context" scilabClass="String[]"></Array>
+          <mxGraphModel as="model">
+            <root>
+              <mxCell id="-4221c697:1a2563f0627:-7d7e"/>
+              <mxCell id="-4221c697:1a2563f0628:-7d7e" parent="-4221c697:1a2563f0627:-7d7e"/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7d7d" parent="-4221c697:1a2563f0628:-7d7e" interfaceFunctionName="STEP" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="step_func" simulationFunctionType="C_OR_FORTRAN" style="">
+                <ScilabString as="exprs" height="3" width="1">
+                  <data line="0" column="0" value="0"/>
+                  <data line="1" column="0" value="0"/>
+                  <data line="2" column="0" value="1"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="2">
+                  <data line="0" column="0" realPart="1.0"/>
+                  <data line="0" column="1" realPart="1.0"/>
+                </ScilabDouble>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="0.0" y="0.0" width="40.0" height="40.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7d7c" parent="-4221c697:1a2563f0626:-7d7d" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7d7b" parent="-4221c697:1a2563f0626:-7d7d" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d7a" parent="-4221c697:1a2563f0626:-7d7d" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutBlock id="-4221c697:1a2563f0626:-7d79" parent="-4221c697:1a2563f0628:-7d7e" interfaceFunctionName="OUT_f" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="output" simulationFunctionType="DEFAULT" style="">
+                <ScilabString as="exprs" height="1" width="1">
+                  <data line="0" column="0" value="1"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="1"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="80.0" y="10.0" width="20.0" height="20.0"/>
+              </ExplicitOutBlock>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7d78" parent="-4221c697:1a2563f0626:-7d79" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7d77" parent="-4221c697:1a2563f0628:-7d7e" source="-4221c697:1a2563f0626:-7d7a" target="-4221c697:1a2563f0626:-7d78" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <Array as="points"></Array>
+                </mxGeometry>
+              </ExplicitLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7d76" parent="-4221c697:1a2563f0628:-7d7e" source="-4221c697:1a2563f0626:-7d7b" target="-4221c697:1a2563f0626:-7d7c" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="0.0" y="0.0"/>
+                  <Array as="points">
+                    <mxPoint x="20.0" y="-20.0"/>
+                    <mxPoint x="-20.0" y="-20.0"/>
+                    <mxPoint x="-20.0" y="60.0"/>
+                    <mxPoint x="20.0" y="60.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="1.0" y="1.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+            </root>
+          </mxGraphModel>
+          <mxCell as="defaultParent" id="-4221c697:1a2563f0628:-7d7e" parent="-4221c697:1a2563f0627:-7d7e"/>
+        </SuperBlockDiagram>
+      </BasicBlock>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d75" parent="-4221c697:1a2563f0626:-7d7e" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d74" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$ $">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;-1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="2" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="-1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="111.0" y="48.0" width="38.0" height="40.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d73" parent="-4221c697:1a2563f0626:-7d74" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d72" parent="-4221c697:1a2563f0626:-7d74" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d71" parent="-4221c697:1a2563f0626:-7d74" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d70" parent="0:2:0" interfaceFunctionName="CLR" blockType="c" dependsOnU="0" dependsOnT="1" simulationFunctionName="csslti4" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\frac{32}{p}$">
+        <ScilabString as="exprs" height="2" width="1">
+          <data line="0" column="0" value="32"/>
+          <data line="1" column="0" value="s"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="4">
+          <data line="0" column="0" realPart="-0.0"/>
+          <data line="0" column="1" realPart="1.0"/>
+          <data line="0" column="2" realPart="32.0"/>
+          <data line="0" column="3" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="1" width="1">
+          <data line="0" column="0" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="192.0" y="44.0" width="91.0" height="48.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d6f" parent="-4221c697:1a2563f0626:-7d70" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d6e" parent="-4221c697:1a2563f0626:-7d70" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d6d" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$ $">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;-1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="2" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="-1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="332.0" y="48.0" width="38.0" height="40.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d6c" parent="-4221c697:1a2563f0626:-7d6d" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d6b" parent="-4221c697:1a2563f0626:-7d6d" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d6a" parent="-4221c697:1a2563f0626:-7d6d" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d69" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="403.0" y="66.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d68" parent="-4221c697:1a2563f0626:-7d69" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d67" parent="-4221c697:1a2563f0626:-7d69" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d66" parent="-4221c697:1a2563f0626:-7d69" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d65" parent="-4221c697:1a2563f0626:-7d69" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d64" parent="0:2:0" interfaceFunctionName="CLR" blockType="c" dependsOnU="0" dependsOnT="1" simulationFunctionName="csslti4" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\frac{k_0}{T^2p^2+2dTp+1}=\frac{1{,}5}{4p^2+1{,}6p+1}$">
+        <ScilabString as="exprs" height="2" width="1">
+          <data line="0" column="0" value="1.5"/>
+          <data line="1" column="0" value="4*s^2+1.6*s+1"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="9">
+          <data line="0" column="0" realPart="0.0"/>
+          <data line="0" column="1" realPart="-0.25"/>
+          <data line="0" column="2" realPart="1.0"/>
+          <data line="0" column="3" realPart="-0.4"/>
+          <data line="0" column="4" realPart="0.0"/>
+          <data line="0" column="5" realPart="1.0"/>
+          <data line="0" column="6" realPart="0.375"/>
+          <data line="0" column="7" realPart="0.0"/>
+          <data line="0" column="8" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="1" width="2">
+          <data line="0" column="0" realPart="0.0"/>
+          <data line="0" column="1" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="495.0" y="40.0" width="295.0" height="56.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d63" parent="-4221c697:1a2563f0626:-7d64" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d62" parent="-4221c697:1a2563f0626:-7d64" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d61" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="879.0" y="66.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d60" parent="-4221c697:1a2563f0626:-7d61" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d5f" parent="-4221c697:1a2563f0626:-7d61" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d5e" parent="-4221c697:1a2563f0626:-7d61" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d5d" parent="-4221c697:1a2563f0626:-7d61" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d5c" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$+$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="2" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="374.0" y="151.0" width="38.0" height="40.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d5b" parent="-4221c697:1a2563f0626:-7d5c" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d5a" parent="-4221c697:1a2563f0626:-7d5c" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d59" parent="-4221c697:1a2563f0626:-7d5c" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d58" parent="0:2:0" interfaceFunctionName="CLR" blockType="c" dependsOnU="1" dependsOnT="1" simulationFunctionName="csslti4" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$\frac{9{,}910345p+14{,}045977}{0{,}086207p+1}$">
+        <ScilabString as="exprs" height="2" width="1">
+          <data line="0" column="0" value="(192*(5/58)-1.6-5/58)/1.5*s+(256*(5/58)-1)/1.5"/>
+          <data line="1" column="0" value="(5/58)*s+1"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="4">
+          <data line="0" column="0" realPart="-11.6"/>
+          <data line="0" column="1" realPart="1.0"/>
+          <data line="0" column="2" realPart="-1170.6026666666667"/>
+          <data line="0" column="3" realPart="114.96000000000001"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="1" width="1">
+          <data line="0" column="0" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="462.0" y="143.0" width="283.0" height="56.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d57" parent="-4221c697:1a2563f0626:-7d58" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d56" parent="-4221c697:1a2563f0626:-7d58" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d55" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$ $">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;-1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="2" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="-1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="951.0" y="219.0" width="40.0" height="42.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d54" parent="-4221c697:1a2563f0626:-7d55" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d53" parent="-4221c697:1a2563f0626:-7d55" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d52" parent="-4221c697:1a2563f0626:-7d55" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d51" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="891.0" y="238.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d50" parent="-4221c697:1a2563f0626:-7d51" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d4f" parent="-4221c697:1a2563f0626:-7d51" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d4e" parent="-4221c697:1a2563f0626:-7d51" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d4d" parent="-4221c697:1a2563f0626:-7d51" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d4c" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$1/T^2$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="0.25"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="0.25"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="375.0" y="301.0" width="100.0" height="46.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d4b" parent="-4221c697:1a2563f0626:-7d4c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d4a" parent="-4221c697:1a2563f0626:-7d4c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d49" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$ $">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;-1;-1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="3" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="-1"/>
+          <data line="0" column="2" value="-1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="541.0" y="297.0" width="44.0" height="54.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d48" parent="-4221c697:1a2563f0626:-7d49" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d47" parent="-4221c697:1a2563f0626:-7d49" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d46" parent="-4221c697:1a2563f0626:-7d49" ordering="3" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d45" parent="-4221c697:1a2563f0626:-7d49" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d44" parent="0:2:0" interfaceFunctionName="INTEGRAL_m" blockType="c" dependsOnU="0" dependsOnT="1" simulationFunctionName="integral_func" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\frac{1}{p}$">
+        <ScilabString as="exprs" height="5" width="1">
+          <data line="0" column="0" value="0"/>
+          <data line="1" column="0" value="0"/>
+          <data line="2" column="0" value="0"/>
+          <data line="3" column="0" value="1"/>
+          <data line="4" column="0" value="-1"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="1" width="1">
+          <data line="0" column="0" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="620.0" y="301.0" width="49.0" height="46.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d43" parent="-4221c697:1a2563f0626:-7d44" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d42" parent="-4221c697:1a2563f0626:-7d44" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d41" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="698.0" y="322.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d40" parent="-4221c697:1a2563f0626:-7d41" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d3f" parent="-4221c697:1a2563f0626:-7d41" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d3e" parent="-4221c697:1a2563f0626:-7d41" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d3d" parent="-4221c697:1a2563f0626:-7d41" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d3c" parent="0:2:0" interfaceFunctionName="INTEGRAL_m" blockType="c" dependsOnU="0" dependsOnT="1" simulationFunctionName="integral_func" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\frac{1}{p}$">
+        <ScilabString as="exprs" height="5" width="1">
+          <data line="0" column="0" value="0"/>
+          <data line="1" column="0" value="0"/>
+          <data line="2" column="0" value="0"/>
+          <data line="3" column="0" value="1"/>
+          <data line="4" column="0" value="-1"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="1" width="1">
+          <data line="0" column="0" realPart="0.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="739.0" y="301.0" width="49.0" height="46.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d3b" parent="-4221c697:1a2563f0626:-7d3c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d3a" parent="-4221c697:1a2563f0626:-7d3c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d39" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="819.0" y="322.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d38" parent="-4221c697:1a2563f0626:-7d39" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d37" parent="-4221c697:1a2563f0626:-7d39" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d36" parent="-4221c697:1a2563f0626:-7d39" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d35" parent="-4221c697:1a2563f0626:-7d39" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d34" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$k_0$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="1.5"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="1.5"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="868.0" y="302.0" width="85.0" height="44.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d33" parent="-4221c697:1a2563f0626:-7d34" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d32" parent="-4221c697:1a2563f0626:-7d34" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SplitBlock id="-4221c697:1a2563f0626:-7d31" parent="0:2:0" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="985.0" y="322.0" width="4.0" height="4.0"/>
+      </SplitBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d30" parent="-4221c697:1a2563f0626:-7d31" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d2f" parent="-4221c697:1a2563f0626:-7d31" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d2e" parent="-4221c697:1a2563f0626:-7d31" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d2d" parent="-4221c697:1a2563f0626:-7d31" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d2c" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$1/T^2$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="0.25"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="0.25"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="646.0" y="242.0" width="105.0" height="42.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d2b" parent="-4221c697:1a2563f0626:-7d2c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d2a" parent="-4221c697:1a2563f0626:-7d2c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d29" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$2d/T$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="0.4"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="0.4"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="642.0" y="375.0" width="105.0" height="45.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d28" parent="-4221c697:1a2563f0626:-7d29" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d27" parent="-4221c697:1a2563f0626:-7d29" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d26" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$26{,}4$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="26.4"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="26.4"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="637.0" y="450.0" width="94.0" height="40.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d25" parent="-4221c697:1a2563f0626:-7d26" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d24" parent="-4221c697:1a2563f0626:-7d26" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <BasicBlock id="-4221c697:1a2563f0626:-7d23" parent="0:2:0" interfaceFunctionName="GAINBLK_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="gain" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=triangle;perimeter=trianglePerimeter;direction=east;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=15;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$63$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="63"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="1" width="1">
+          <data line="0" column="0" realPart="63.0"/>
+        </ScilabDouble>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="637.0" y="516.0" width="94.0" height="40.0"/>
+      </BasicBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d22" parent="-4221c697:1a2563f0626:-7d23" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d21" parent="-4221c697:1a2563f0626:-7d23" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <Summation id="-4221c697:1a2563f0626:-7d20" parent="0:2:0" interfaceFunctionName="SUMMATION" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="summation" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=ellipse;perimeter=ellipsePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;mirror=true;displayedLabel=$+$">
+        <ScilabString as="exprs" height="1" width="1">
+          <data line="0" column="0" value="[1;1]"/>
+        </ScilabString>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabInteger as="integerParameters" height="1" width="2" intPrecision="sci_int32">
+          <data line="0" column="0" value="1"/>
+          <data line="0" column="1" value="1"/>
+        </ScilabInteger>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="531.0" y="471.0" width="42.0" height="44.0"/>
+      </Summation>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d1f" parent="-4221c697:1a2563f0626:-7d20" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d1e" parent="-4221c697:1a2563f0626:-7d20" ordering="2" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d1d" parent="-4221c697:1a2563f0626:-7d20" ordering="1" dataType="REAL_MATRIX" dataColumns="-2" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+      <SuperBlock id="-4221c697:1a2563f0626:-7d1c" parent="0:2:0" interfaceFunctionName="SUPER_f" blockType="h" dependsOnU="0" dependsOnT="0" simulationFunctionName="super" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\boxed{y}$" description="Выход объекта y">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="1140.0" y="130.0" width="61.0" height="43.0"/>
+        <SuperBlockDiagram as="child" background="-1" gridEnabled="1" title="">
+          <Array as="context" scilabClass="String[]"></Array>
+          <mxGraphModel as="model">
+            <root>
+              <mxCell id="-4221c697:1a2563f0627:-7d1c"/>
+              <mxCell id="-4221c697:1a2563f0628:-7d1c" parent="-4221c697:1a2563f0627:-7d1c"/>
+              <ExplicitInBlock id="-4221c697:1a2563f0626:-7d1b" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="IN_f" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="input" simulationFunctionType="DEFAULT" style="">
+                <ScilabString as="exprs" height="1" width="1">
+                  <data line="0" column="0" value="1"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="1"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="35.0" y="185.0" width="35.0" height="30.0"/>
+              </ExplicitInBlock>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d1a" parent="-4221c697:1a2563f0626:-7d1b" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7d19" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="CSCOPE" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="cscope" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Осциллограф" description="Выход объекта y">
+                <ScilabString as="exprs" height="10" width="1">
+                  <data line="0" column="0" value="1 3 5 7 9 11 13 15"/>
+                  <data line="1" column="0" value="20020"/>
+                  <data line="2" column="0" value="[20;100]"/>
+                  <data line="3" column="0" value="[410;360]"/>
+                  <data line="4" column="0" value="-0.15"/>
+                  <data line="5" column="0" value="1.35"/>
+                  <data line="6" column="0" value="12"/>
+                  <data line="7" column="0" value="40"/>
+                  <data line="8" column="0" value="0"/>
+                  <data line="9" column="0" value="Выход объекта y"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="4">
+                  <data line="0" column="0" realPart="0.0"/>
+                  <data line="0" column="1" realPart="-0.15"/>
+                  <data line="0" column="2" realPart="1.35"/>
+                  <data line="0" column="3" realPart="12.0"/>
+                </ScilabDouble>
+                <ScilabInteger as="integerParameters" height="1" width="43" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20020"/>
+                  <data line="0" column="1" value="1"/>
+                  <data line="0" column="2" value="40"/>
+                  <data line="0" column="3" value="1"/>
+                  <data line="0" column="4" value="3"/>
+                  <data line="0" column="5" value="5"/>
+                  <data line="0" column="6" value="7"/>
+                  <data line="0" column="7" value="9"/>
+                  <data line="0" column="8" value="11"/>
+                  <data line="0" column="9" value="13"/>
+                  <data line="0" column="10" value="15"/>
+                  <data line="0" column="11" value="20"/>
+                  <data line="0" column="12" value="100"/>
+                  <data line="0" column="13" value="410"/>
+                  <data line="0" column="14" value="360"/>
+                  <data line="0" column="15" value="208"/>
+                  <data line="0" column="16" value="146"/>
+                  <data line="0" column="17" value="209"/>
+                  <data line="0" column="18" value="139"/>
+                  <data line="0" column="19" value="209"/>
+                  <data line="0" column="20" value="133"/>
+                  <data line="0" column="21" value="208"/>
+                  <data line="0" column="22" value="190"/>
+                  <data line="0" column="23" value="208"/>
+                  <data line="0" column="24" value="180"/>
+                  <data line="0" column="25" value="32"/>
+                  <data line="0" column="26" value="208"/>
+                  <data line="0" column="27" value="190"/>
+                  <data line="0" column="28" value="208"/>
+                  <data line="0" column="29" value="177"/>
+                  <data line="0" column="30" value="209"/>
+                  <data line="0" column="31" value="138"/>
+                  <data line="0" column="32" value="208"/>
+                  <data line="0" column="33" value="181"/>
+                  <data line="0" column="34" value="208"/>
+                  <data line="0" column="35" value="186"/>
+                  <data line="0" column="36" value="209"/>
+                  <data line="0" column="37" value="130"/>
+                  <data line="0" column="38" value="208"/>
+                  <data line="0" column="39" value="176"/>
+                  <data line="0" column="40" value="32"/>
+                  <data line="0" column="41" value="121"/>
+                  <data line="0" column="42" value="27"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="226.0" width="124.0" height="40.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7d18" parent="-4221c697:1a2563f0626:-7d19" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7d17" parent="-4221c697:1a2563f0626:-7d19" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7d16" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="TOWS_c" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="tows_c" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=В Scilab">
+                <ScilabString as="exprs" height="3" width="1">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="1" column="0" value="lab6_y"/>
+                  <data line="2" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="8" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="0" column="1" value="6"/>
+                  <data line="0" column="2" value="108"/>
+                  <data line="0" column="3" value="97"/>
+                  <data line="0" column="4" value="98"/>
+                  <data line="0" column="5" value="54"/>
+                  <data line="0" column="6" value="95"/>
+                  <data line="0" column="7" value="121"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="307.0" width="124.0" height="36.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7d15" parent="-4221c697:1a2563f0626:-7d16" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7d14" parent="-4221c697:1a2563f0626:-7d16" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7d13" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="135.0" y="200.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7d12" parent="-4221c697:1a2563f0626:-7d13" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d11" parent="-4221c697:1a2563f0626:-7d13" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d10" parent="-4221c697:1a2563f0626:-7d13" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7d0f" parent="-4221c697:1a2563f0626:-7d13" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7d0e" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="SampleCLK" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="sampleclk" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Шаг 0,002 с">
+                <ScilabString as="exprs" height="2" width="1">
+                  <data line="0" column="0" value="0.002"/>
+                  <data line="1" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="2">
+                  <data line="0" column="0" realPart="0.002"/>
+                  <data line="0" column="1" realPart="0.0"/>
+                </ScilabDouble>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="226.0" y="105.0" width="98.0" height="40.0"/>
+              </BasicBlock>
+              <CommandPort id="-4221c697:1a2563f0626:-7d0d" parent="-4221c697:1a2563f0626:-7d0e" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7d0c" parent="-4221c697:1a2563f0628:-7d1c" interfaceFunctionName="CLKSPLIT_f" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="split" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="272.0" y="175.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7d0b" parent="-4221c697:1a2563f0626:-7d0c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7d0a" parent="-4221c697:1a2563f0626:-7d0c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7d09" parent="-4221c697:1a2563f0626:-7d0c" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7d08" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d1a" target="-4221c697:1a2563f0626:-7d12" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="70.0" y="200.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="135.0" y="203.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7d07" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d11" target="-4221c697:1a2563f0626:-7d17" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="204.5"/>
+                  <Array as="points">
+                    <mxPoint x="177.0" y="203.0"/>
+                    <mxPoint x="177.0" y="246.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="246.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7d06" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d10" target="-4221c697:1a2563f0626:-7d14" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="203.0"/>
+                  <Array as="points">
+                    <mxPoint x="178.0" y="203.0"/>
+                    <mxPoint x="178.0" y="325.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="325.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7d05" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d0d" target="-4221c697:1a2563f0626:-7d0b" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="105.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="181.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7d04" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d0a" target="-4221c697:1a2563f0626:-7d18" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="266.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7d03" parent="-4221c697:1a2563f0628:-7d1c" source="-4221c697:1a2563f0626:-7d09" target="-4221c697:1a2563f0626:-7d15" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points">
+                    <mxPoint x="356.0" y="178.0"/>
+                    <mxPoint x="356.0" y="289.0"/>
+                    <mxPoint x="275.0" y="289.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="275.0" y="343.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+            </root>
+          </mxGraphModel>
+          <mxCell as="defaultParent" id="-4221c697:1a2563f0628:-7d1c" parent="-4221c697:1a2563f0627:-7d1c"/>
+        </SuperBlockDiagram>
+      </SuperBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7d02" parent="-4221c697:1a2563f0626:-7d1c" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SuperBlock id="-4221c697:1a2563f0626:-7d01" parent="0:2:0" interfaceFunctionName="SUPER_f" blockType="h" dependsOnU="0" dependsOnT="0" simulationFunctionName="super" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\boxed{\Delta}$" description="Ошибка наблюдения Delta">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="1140.0" y="253.0" width="61.0" height="43.0"/>
+        <SuperBlockDiagram as="child" background="-1" gridEnabled="1" title="">
+          <Array as="context" scilabClass="String[]"></Array>
+          <mxGraphModel as="model">
+            <root>
+              <mxCell id="-4221c697:1a2563f0627:-7d01"/>
+              <mxCell id="-4221c697:1a2563f0628:-7d01" parent="-4221c697:1a2563f0627:-7d01"/>
+              <ExplicitInBlock id="-4221c697:1a2563f0626:-7d00" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="IN_f" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="input" simulationFunctionType="DEFAULT" style="">
+                <ScilabString as="exprs" height="1" width="1">
+                  <data line="0" column="0" value="1"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="1"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="35.0" y="185.0" width="35.0" height="30.0"/>
+              </ExplicitInBlock>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cff" parent="-4221c697:1a2563f0626:-7d00" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7cfe" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="CSCOPE" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="cscope" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Осциллограф" description="Ошибка наблюдения Delta">
+                <ScilabString as="exprs" height="10" width="1">
+                  <data line="0" column="0" value="1 3 5 7 9 11 13 15"/>
+                  <data line="1" column="0" value="20022"/>
+                  <data line="2" column="0" value="[690;100]"/>
+                  <data line="3" column="0" value="[410;360]"/>
+                  <data line="4" column="0" value="-0.1"/>
+                  <data line="5" column="0" value="0.1"/>
+                  <data line="6" column="0" value="12"/>
+                  <data line="7" column="0" value="40"/>
+                  <data line="8" column="0" value="0"/>
+                  <data line="9" column="0" value="Ошибка наблюдения Delta"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="4">
+                  <data line="0" column="0" realPart="0.0"/>
+                  <data line="0" column="1" realPart="-0.1"/>
+                  <data line="0" column="2" realPart="0.1"/>
+                  <data line="0" column="3" realPart="12.0"/>
+                </ScilabDouble>
+                <ScilabInteger as="integerParameters" height="1" width="55" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20022"/>
+                  <data line="0" column="1" value="1"/>
+                  <data line="0" column="2" value="40"/>
+                  <data line="0" column="3" value="1"/>
+                  <data line="0" column="4" value="3"/>
+                  <data line="0" column="5" value="5"/>
+                  <data line="0" column="6" value="7"/>
+                  <data line="0" column="7" value="9"/>
+                  <data line="0" column="8" value="11"/>
+                  <data line="0" column="9" value="13"/>
+                  <data line="0" column="10" value="15"/>
+                  <data line="0" column="11" value="690"/>
+                  <data line="0" column="12" value="100"/>
+                  <data line="0" column="13" value="410"/>
+                  <data line="0" column="14" value="360"/>
+                  <data line="0" column="15" value="208"/>
+                  <data line="0" column="16" value="158"/>
+                  <data line="0" column="17" value="209"/>
+                  <data line="0" column="18" value="136"/>
+                  <data line="0" column="19" value="208"/>
+                  <data line="0" column="20" value="184"/>
+                  <data line="0" column="21" value="208"/>
+                  <data line="0" column="22" value="177"/>
+                  <data line="0" column="23" value="208"/>
+                  <data line="0" column="24" value="186"/>
+                  <data line="0" column="25" value="208"/>
+                  <data line="0" column="26" value="176"/>
+                  <data line="0" column="27" value="32"/>
+                  <data line="0" column="28" value="208"/>
+                  <data line="0" column="29" value="189"/>
+                  <data line="0" column="30" value="208"/>
+                  <data line="0" column="31" value="176"/>
+                  <data line="0" column="32" value="208"/>
+                  <data line="0" column="33" value="177"/>
+                  <data line="0" column="34" value="208"/>
+                  <data line="0" column="35" value="187"/>
+                  <data line="0" column="36" value="209"/>
+                  <data line="0" column="37" value="142"/>
+                  <data line="0" column="38" value="208"/>
+                  <data line="0" column="39" value="180"/>
+                  <data line="0" column="40" value="208"/>
+                  <data line="0" column="41" value="181"/>
+                  <data line="0" column="42" value="208"/>
+                  <data line="0" column="43" value="189"/>
+                  <data line="0" column="44" value="208"/>
+                  <data line="0" column="45" value="184"/>
+                  <data line="0" column="46" value="209"/>
+                  <data line="0" column="47" value="143"/>
+                  <data line="0" column="48" value="32"/>
+                  <data line="0" column="49" value="68"/>
+                  <data line="0" column="50" value="101"/>
+                  <data line="0" column="51" value="108"/>
+                  <data line="0" column="52" value="116"/>
+                  <data line="0" column="53" value="97"/>
+                  <data line="0" column="54" value="39"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="226.0" width="124.0" height="40.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7cfd" parent="-4221c697:1a2563f0626:-7cfe" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7cfc" parent="-4221c697:1a2563f0626:-7cfe" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7cfb" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="TOWS_c" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="tows_c" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=В Scilab">
+                <ScilabString as="exprs" height="3" width="1">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="1" column="0" value="lab6_delta"/>
+                  <data line="2" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="12" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="0" column="1" value="10"/>
+                  <data line="0" column="2" value="108"/>
+                  <data line="0" column="3" value="97"/>
+                  <data line="0" column="4" value="98"/>
+                  <data line="0" column="5" value="54"/>
+                  <data line="0" column="6" value="95"/>
+                  <data line="0" column="7" value="100"/>
+                  <data line="0" column="8" value="101"/>
+                  <data line="0" column="9" value="108"/>
+                  <data line="0" column="10" value="116"/>
+                  <data line="0" column="11" value="97"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="307.0" width="124.0" height="36.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7cfa" parent="-4221c697:1a2563f0626:-7cfb" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7cf9" parent="-4221c697:1a2563f0626:-7cfb" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7cf8" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="135.0" y="200.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7cf7" parent="-4221c697:1a2563f0626:-7cf8" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cf6" parent="-4221c697:1a2563f0626:-7cf8" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cf5" parent="-4221c697:1a2563f0626:-7cf8" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cf4" parent="-4221c697:1a2563f0626:-7cf8" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7cf3" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="SampleCLK" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="sampleclk" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Шаг 0,002 с">
+                <ScilabString as="exprs" height="2" width="1">
+                  <data line="0" column="0" value="0.002"/>
+                  <data line="1" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="2">
+                  <data line="0" column="0" realPart="0.002"/>
+                  <data line="0" column="1" realPart="0.0"/>
+                </ScilabDouble>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="226.0" y="105.0" width="98.0" height="40.0"/>
+              </BasicBlock>
+              <CommandPort id="-4221c697:1a2563f0626:-7cf2" parent="-4221c697:1a2563f0626:-7cf3" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7cf1" parent="-4221c697:1a2563f0628:-7d01" interfaceFunctionName="CLKSPLIT_f" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="split" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="272.0" y="175.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7cf0" parent="-4221c697:1a2563f0626:-7cf1" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7cef" parent="-4221c697:1a2563f0626:-7cf1" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7cee" parent="-4221c697:1a2563f0626:-7cf1" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7ced" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cff" target="-4221c697:1a2563f0626:-7cf7" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="70.0" y="200.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="135.0" y="203.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7cec" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cf6" target="-4221c697:1a2563f0626:-7cfc" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="204.5"/>
+                  <Array as="points">
+                    <mxPoint x="177.0" y="203.0"/>
+                    <mxPoint x="177.0" y="246.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="246.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7ceb" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cf5" target="-4221c697:1a2563f0626:-7cf9" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="203.0"/>
+                  <Array as="points">
+                    <mxPoint x="178.0" y="203.0"/>
+                    <mxPoint x="178.0" y="325.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="325.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7cea" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cf2" target="-4221c697:1a2563f0626:-7cf0" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="105.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="181.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7ce9" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cef" target="-4221c697:1a2563f0626:-7cfd" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="266.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7ce8" parent="-4221c697:1a2563f0628:-7d01" source="-4221c697:1a2563f0626:-7cee" target="-4221c697:1a2563f0626:-7cfa" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points">
+                    <mxPoint x="356.0" y="178.0"/>
+                    <mxPoint x="356.0" y="289.0"/>
+                    <mxPoint x="275.0" y="289.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="275.0" y="343.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+            </root>
+          </mxGraphModel>
+          <mxCell as="defaultParent" id="-4221c697:1a2563f0628:-7d01" parent="-4221c697:1a2563f0627:-7d01"/>
+        </SuperBlockDiagram>
+      </SuperBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7ce7" parent="-4221c697:1a2563f0626:-7d01" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <SuperBlock id="-4221c697:1a2563f0626:-7ce6" parent="0:2:0" interfaceFunctionName="SUPER_f" blockType="h" dependsOnU="0" dependsOnT="0" simulationFunctionName="super" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=$\boxed{y_m}$" description="Выход наблюдателя ym">
+        <ScilabDouble as="exprs" height="0" width="0"/>
+        <ScilabDouble as="realParameters" height="0" width="0"/>
+        <ScilabDouble as="integerParameters" height="0" width="0"/>
+        <Array as="objectsParameters" scilabClass="ScilabList"/>
+        <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+          <data line="0" column="0" value="0"/>
+        </ScilabInteger>
+        <ScilabDouble as="state" height="0" width="0"/>
+        <ScilabDouble as="dState" height="0" width="0"/>
+        <Array as="oDState" scilabClass="ScilabList"/>
+        <Array as="equations" scilabClass="ScilabList"/>
+        <mxGeometry as="geometry" x="1140.0" y="327.0" width="61.0" height="43.0"/>
+        <SuperBlockDiagram as="child" background="-1" gridEnabled="1" title="">
+          <Array as="context" scilabClass="String[]"></Array>
+          <mxGraphModel as="model">
+            <root>
+              <mxCell id="-4221c697:1a2563f0627:-7ce6"/>
+              <mxCell id="-4221c697:1a2563f0628:-7ce6" parent="-4221c697:1a2563f0627:-7ce6"/>
+              <ExplicitInBlock id="-4221c697:1a2563f0626:-7ce5" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="IN_f" blockType="c" dependsOnU="0" dependsOnT="0" simulationFunctionName="input" simulationFunctionType="DEFAULT" style="">
+                <ScilabString as="exprs" height="1" width="1">
+                  <data line="0" column="0" value="1"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="1"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="35.0" y="185.0" width="35.0" height="30.0"/>
+              </ExplicitInBlock>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7ce4" parent="-4221c697:1a2563f0626:-7ce5" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7ce3" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="CSCOPE" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="cscope" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Осциллограф" description="Выход наблюдателя ym">
+                <ScilabString as="exprs" height="10" width="1">
+                  <data line="0" column="0" value="1 3 5 7 9 11 13 15"/>
+                  <data line="1" column="0" value="20021"/>
+                  <data line="2" column="0" value="[355;100]"/>
+                  <data line="3" column="0" value="[410;360]"/>
+                  <data line="4" column="0" value="-0.15"/>
+                  <data line="5" column="0" value="1.35"/>
+                  <data line="6" column="0" value="12"/>
+                  <data line="7" column="0" value="40"/>
+                  <data line="8" column="0" value="0"/>
+                  <data line="9" column="0" value="Выход наблюдателя ym"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="4">
+                  <data line="0" column="0" realPart="0.0"/>
+                  <data line="0" column="1" realPart="-0.15"/>
+                  <data line="0" column="2" realPart="1.35"/>
+                  <data line="0" column="3" realPart="12.0"/>
+                </ScilabDouble>
+                <ScilabInteger as="integerParameters" height="1" width="52" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20021"/>
+                  <data line="0" column="1" value="1"/>
+                  <data line="0" column="2" value="40"/>
+                  <data line="0" column="3" value="1"/>
+                  <data line="0" column="4" value="3"/>
+                  <data line="0" column="5" value="5"/>
+                  <data line="0" column="6" value="7"/>
+                  <data line="0" column="7" value="9"/>
+                  <data line="0" column="8" value="11"/>
+                  <data line="0" column="9" value="13"/>
+                  <data line="0" column="10" value="15"/>
+                  <data line="0" column="11" value="355"/>
+                  <data line="0" column="12" value="100"/>
+                  <data line="0" column="13" value="410"/>
+                  <data line="0" column="14" value="360"/>
+                  <data line="0" column="15" value="208"/>
+                  <data line="0" column="16" value="146"/>
+                  <data line="0" column="17" value="209"/>
+                  <data line="0" column="18" value="139"/>
+                  <data line="0" column="19" value="209"/>
+                  <data line="0" column="20" value="133"/>
+                  <data line="0" column="21" value="208"/>
+                  <data line="0" column="22" value="190"/>
+                  <data line="0" column="23" value="208"/>
+                  <data line="0" column="24" value="180"/>
+                  <data line="0" column="25" value="32"/>
+                  <data line="0" column="26" value="208"/>
+                  <data line="0" column="27" value="189"/>
+                  <data line="0" column="28" value="208"/>
+                  <data line="0" column="29" value="176"/>
+                  <data line="0" column="30" value="208"/>
+                  <data line="0" column="31" value="177"/>
+                  <data line="0" column="32" value="208"/>
+                  <data line="0" column="33" value="187"/>
+                  <data line="0" column="34" value="209"/>
+                  <data line="0" column="35" value="142"/>
+                  <data line="0" column="36" value="208"/>
+                  <data line="0" column="37" value="180"/>
+                  <data line="0" column="38" value="208"/>
+                  <data line="0" column="39" value="176"/>
+                  <data line="0" column="40" value="209"/>
+                  <data line="0" column="41" value="130"/>
+                  <data line="0" column="42" value="208"/>
+                  <data line="0" column="43" value="181"/>
+                  <data line="0" column="44" value="208"/>
+                  <data line="0" column="45" value="187"/>
+                  <data line="0" column="46" value="209"/>
+                  <data line="0" column="47" value="143"/>
+                  <data line="0" column="48" value="32"/>
+                  <data line="0" column="49" value="121"/>
+                  <data line="0" column="50" value="109"/>
+                  <data line="0" column="51" value="36"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="226.0" width="124.0" height="40.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7ce2" parent="-4221c697:1a2563f0626:-7ce3" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7ce1" parent="-4221c697:1a2563f0626:-7ce3" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7ce0" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="TOWS_c" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="tows_c" simulationFunctionType="C_OR_FORTRAN" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=В Scilab">
+                <ScilabString as="exprs" height="3" width="1">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="1" column="0" value="lab6_ym"/>
+                  <data line="2" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabInteger as="integerParameters" height="1" width="9" intPrecision="sci_int32">
+                  <data line="0" column="0" value="20000"/>
+                  <data line="0" column="1" value="7"/>
+                  <data line="0" column="2" value="108"/>
+                  <data line="0" column="3" value="97"/>
+                  <data line="0" column="4" value="98"/>
+                  <data line="0" column="5" value="54"/>
+                  <data line="0" column="6" value="95"/>
+                  <data line="0" column="7" value="121"/>
+                  <data line="0" column="8" value="109"/>
+                </ScilabInteger>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="213.0" y="307.0" width="124.0" height="36.0"/>
+              </BasicBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7cdf" parent="-4221c697:1a2563f0626:-7ce0" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7cde" parent="-4221c697:1a2563f0626:-7ce0" ordering="1" initialState="0.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7cdd" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="SPLIT_f" blockType="c" dependsOnU="1" dependsOnT="0" simulationFunctionName="lsplit" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="135.0" y="200.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ExplicitInputPort id="-4221c697:1a2563f0626:-7cdc" parent="-4221c697:1a2563f0626:-7cdd" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cdb" parent="-4221c697:1a2563f0626:-7cdd" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cda" parent="-4221c697:1a2563f0626:-7cdd" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <ExplicitOutputPort id="-4221c697:1a2563f0626:-7cd9" parent="-4221c697:1a2563f0626:-7cdd" ordering="3" dataType="REAL_MATRIX" dataColumns="1" dataLines="-1" initialState="0.0" style="" value="" description=""/>
+              <BasicBlock id="-4221c697:1a2563f0626:-7cd8" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="SampleCLK" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="sampleclk" simulationFunctionType="DEFAULT" style="blockWithLabel;shape=rectangle;perimeter=rectanglePerimeter;rounded=0;fillColor=#FFFFFF;gradientColor=none;strokeColor=#202020;strokeWidth=0.85;fontSize=18;spacing=0;verticalLabelPosition=middle;verticalAlign=middle;displayedLabel=Шаг 0,002 с">
+                <ScilabString as="exprs" height="2" width="1">
+                  <data line="0" column="0" value="0.002"/>
+                  <data line="1" column="0" value="0"/>
+                </ScilabString>
+                <ScilabDouble as="realParameters" height="1" width="2">
+                  <data line="0" column="0" realPart="0.002"/>
+                  <data line="0" column="1" realPart="0.0"/>
+                </ScilabDouble>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="226.0" y="105.0" width="98.0" height="40.0"/>
+              </BasicBlock>
+              <CommandPort id="-4221c697:1a2563f0626:-7cd7" parent="-4221c697:1a2563f0626:-7cd8" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <SplitBlock id="-4221c697:1a2563f0626:-7cd6" parent="-4221c697:1a2563f0628:-7ce6" interfaceFunctionName="CLKSPLIT_f" blockType="d" dependsOnU="0" dependsOnT="0" simulationFunctionName="split" simulationFunctionType="DEFAULT" style="">
+                <ScilabDouble as="exprs" height="0" width="0"/>
+                <ScilabDouble as="realParameters" height="0" width="0"/>
+                <ScilabDouble as="integerParameters" height="0" width="0"/>
+                <Array as="objectsParameters" scilabClass="ScilabList"/>
+                <ScilabInteger as="nbZerosCrossing" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabInteger as="nmode" height="1" width="1" intPrecision="sci_int32">
+                  <data line="0" column="0" value="0"/>
+                </ScilabInteger>
+                <ScilabDouble as="state" height="0" width="0"/>
+                <ScilabDouble as="dState" height="0" width="0"/>
+                <Array as="oDState" scilabClass="ScilabList"/>
+                <Array as="equations" scilabClass="ScilabList"/>
+                <mxGeometry as="geometry" x="272.0" y="175.0" width="6.0" height="6.0"/>
+              </SplitBlock>
+              <ControlPort id="-4221c697:1a2563f0626:-7cd5" parent="-4221c697:1a2563f0626:-7cd6" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7cd4" parent="-4221c697:1a2563f0626:-7cd6" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <CommandPort id="-4221c697:1a2563f0626:-7cd3" parent="-4221c697:1a2563f0626:-7cd6" ordering="2" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="-1.0" style="" value="" description=""/>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7cd2" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7ce4" target="-4221c697:1a2563f0626:-7cdc" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="70.0" y="200.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="135.0" y="203.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7cd1" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7cdb" target="-4221c697:1a2563f0626:-7ce1" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="204.5"/>
+                  <Array as="points">
+                    <mxPoint x="177.0" y="203.0"/>
+                    <mxPoint x="177.0" y="246.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="246.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <ExplicitLink id="-4221c697:1a2563f0626:-7cd0" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7cda" target="-4221c697:1a2563f0626:-7cde" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="141.0" y="203.0"/>
+                  <Array as="points">
+                    <mxPoint x="178.0" y="203.0"/>
+                    <mxPoint x="178.0" y="325.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="213.0" y="325.0"/>
+                </mxGeometry>
+              </ExplicitLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7ccf" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7cd7" target="-4221c697:1a2563f0626:-7cd5" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="105.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="181.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7cce" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7cd4" target="-4221c697:1a2563f0626:-7ce2" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points"></Array>
+                  <mxPoint as="targetPoint" x="275.0" y="266.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+              <CommandControlLink id="-4221c697:1a2563f0626:-7ccd" parent="-4221c697:1a2563f0628:-7ce6" source="-4221c697:1a2563f0626:-7cd3" target="-4221c697:1a2563f0626:-7cdf" style="" value="" description="">
+                <mxGeometry as="geometry">
+                  <mxPoint as="sourcePoint" x="275.0" y="175.0"/>
+                  <Array as="points">
+                    <mxPoint x="356.0" y="178.0"/>
+                    <mxPoint x="356.0" y="289.0"/>
+                    <mxPoint x="275.0" y="289.0"/>
+                  </Array>
+                  <mxPoint as="targetPoint" x="275.0" y="343.0"/>
+                </mxGeometry>
+              </CommandControlLink>
+            </root>
+          </mxGraphModel>
+          <mxCell as="defaultParent" id="-4221c697:1a2563f0628:-7ce6" parent="-4221c697:1a2563f0627:-7ce6"/>
+        </SuperBlockDiagram>
+      </SuperBlock>
+      <ExplicitInputPort id="-4221c697:1a2563f0626:-7ccc" parent="-4221c697:1a2563f0626:-7ce6" ordering="1" dataType="REAL_MATRIX" dataColumns="1" dataLines="1" initialState="0.0" style="" value="" description=""/>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7ccb" parent="0:2:0" source="-4221c697:1a2563f0626:-7d75" target="-4221c697:1a2563f0626:-7d73" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="66.0" y="68.0"/>
+          <Array as="points">
+            <mxPoint x="91.0" y="68.0"/>
+            <mxPoint x="91.0" y="61.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="111.0" y="74.66666666666667"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cca" parent="0:2:0" source="-4221c697:1a2563f0626:-7d71" target="-4221c697:1a2563f0626:-7d6f" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="149.0" y="68.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="192.0" y="68.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc9" parent="0:2:0" source="-4221c697:1a2563f0626:-7d6e" target="-4221c697:1a2563f0626:-7d6c" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="283.0" y="68.0"/>
+          <Array as="points">
+            <mxPoint x="308.0" y="68.0"/>
+            <mxPoint x="308.0" y="61.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="332.0" y="74.66666666666667"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc8" parent="0:2:0" source="-4221c697:1a2563f0626:-7d6a" target="-4221c697:1a2563f0626:-7d68" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="370.0" y="68.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="403.0" y="68.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc7" parent="0:2:0" source="-4221c697:1a2563f0626:-7d67" target="-4221c697:1a2563f0626:-7d63" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="407.0" y="69.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="495.0" y="68.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc6" parent="0:2:0" source="-4221c697:1a2563f0626:-7d62" target="-4221c697:1a2563f0626:-7d60" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="790.0" y="68.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="879.0" y="68.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc5" parent="0:2:0" source="-4221c697:1a2563f0626:-7d66" target="-4221c697:1a2563f0626:-7d5b" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="407.0" y="68.0"/>
+          <Array as="points">
+            <mxPoint x="405.0" y="121.0"/>
+            <mxPoint x="350.0" y="121.0"/>
+            <mxPoint x="350.0" y="164.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="374.0" y="177.66666666666669"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc4" parent="0:2:0" source="-4221c697:1a2563f0626:-7d5f" target="-4221c697:1a2563f0626:-7d54" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="883.0" y="69.0"/>
+          <Array as="points">
+            <mxPoint x="1031.0" y="68.0"/>
+            <mxPoint x="1031.0" y="233.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="951.0" y="247.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc3" parent="0:2:0" source="-4221c697:1a2563f0626:-7d52" target="-4221c697:1a2563f0626:-7d50" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="991.0" y="240.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="891.0" y="240.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc2" parent="0:2:0" source="-4221c697:1a2563f0626:-7d4f" target="-4221c697:1a2563f0626:-7d57" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="895.0" y="241.0"/>
+          <Array as="points">
+            <mxPoint x="893.0" y="171.0"/>
+            <mxPoint x="768.0" y="171.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="462.0" y="171.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc1" parent="0:2:0" source="-4221c697:1a2563f0626:-7d56" target="-4221c697:1a2563f0626:-7d5a" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="745.0" y="171.0"/>
+          <Array as="points">
+            <mxPoint x="436.0" y="171.0"/>
+            <mxPoint x="436.0" y="211.0"/>
+            <mxPoint x="346.0" y="211.0"/>
+            <mxPoint x="346.0" y="178.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="374.0" y="164.33333333333334"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cc0" parent="0:2:0" source="-4221c697:1a2563f0626:-7d59" target="-4221c697:1a2563f0626:-7d4b" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="412.0" y="171.0"/>
+          <Array as="points">
+            <mxPoint x="427.0" y="171.0"/>
+            <mxPoint x="427.0" y="274.0"/>
+            <mxPoint x="350.0" y="274.0"/>
+            <mxPoint x="350.0" y="324.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="375.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cbf" parent="0:2:0" source="-4221c697:1a2563f0626:-7d4a" target="-4221c697:1a2563f0626:-7d48" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="475.0" y="324.0"/>
+          <Array as="points">
+            <mxPoint x="517.0" y="324.0"/>
+            <mxPoint x="517.0" y="310.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="541.0" y="337.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cbe" parent="0:2:0" source="-4221c697:1a2563f0626:-7d45" target="-4221c697:1a2563f0626:-7d43" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="585.0" y="324.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="620.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cbd" parent="0:2:0" source="-4221c697:1a2563f0626:-7d42" target="-4221c697:1a2563f0626:-7d40" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="669.0" y="324.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="698.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cbc" parent="0:2:0" source="-4221c697:1a2563f0626:-7d3f" target="-4221c697:1a2563f0626:-7d3b" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="702.0" y="325.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="739.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cbb" parent="0:2:0" source="-4221c697:1a2563f0626:-7d3a" target="-4221c697:1a2563f0626:-7d38" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="788.0" y="324.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="819.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cba" parent="0:2:0" source="-4221c697:1a2563f0626:-7d37" target="-4221c697:1a2563f0626:-7d33" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="823.0" y="325.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="868.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb9" parent="0:2:0" source="-4221c697:1a2563f0626:-7d32" target="-4221c697:1a2563f0626:-7d30" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="953.0" y="324.0"/>
+          <Array as="points"></Array>
+          <mxPoint as="targetPoint" x="985.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb8" parent="0:2:0" source="-4221c697:1a2563f0626:-7d2f" target="-4221c697:1a2563f0626:-7d53" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="989.0" y="325.0"/>
+          <Array as="points">
+            <mxPoint x="1007.0" y="324.0"/>
+            <mxPoint x="1007.0" y="247.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="951.0" y="233.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb7" parent="0:2:0" source="-4221c697:1a2563f0626:-7d36" target="-4221c697:1a2563f0626:-7d2b" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="823.0" y="324.0"/>
+          <Array as="points">
+            <mxPoint x="821.0" y="263.0"/>
+            <mxPoint x="771.0" y="263.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="646.0" y="263.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb6" parent="0:2:0" source="-4221c697:1a2563f0626:-7d2a" target="-4221c697:1a2563f0626:-7d47" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="751.0" y="263.0"/>
+          <Array as="points">
+            <mxPoint x="528.0" y="263.0"/>
+            <mxPoint x="528.0" y="324.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="541.0" y="324.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb5" parent="0:2:0" source="-4221c697:1a2563f0626:-7d3e" target="-4221c697:1a2563f0626:-7d28" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="702.0" y="324.0"/>
+          <Array as="points">
+            <mxPoint x="701.0" y="365.0"/>
+            <mxPoint x="775.0" y="365.0"/>
+            <mxPoint x="775.0" y="398.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="642.0" y="397.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb4" parent="0:2:0" source="-4221c697:1a2563f0626:-7d27" target="-4221c697:1a2563f0626:-7d46" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="747.0" y="397.5"/>
+          <Array as="points">
+            <mxPoint x="513.0" y="398.0"/>
+            <mxPoint x="513.0" y="337.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="541.0" y="310.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb3" parent="0:2:0" source="-4221c697:1a2563f0626:-7d5e" target="-4221c697:1a2563f0626:-7d72" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="883.0" y="68.0"/>
+          <Array as="points">
+            <mxPoint x="881.0" y="112.0"/>
+            <mxPoint x="91.0" y="112.0"/>
+            <mxPoint x="91.0" y="75.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="111.0" y="61.333333333333336"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb2" parent="0:2:0" source="-4221c697:1a2563f0626:-7d3d" target="-4221c697:1a2563f0626:-7d25" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="702.0" y="323.0"/>
+          <Array as="points">
+            <mxPoint x="701.0" y="348.0"/>
+            <mxPoint x="796.0" y="348.0"/>
+            <mxPoint x="796.0" y="435.0"/>
+            <mxPoint x="755.0" y="435.0"/>
+            <mxPoint x="755.0" y="470.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="637.0" y="470.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb1" parent="0:2:0" source="-4221c697:1a2563f0626:-7d35" target="-4221c697:1a2563f0626:-7d22" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="823.0" y="323.0"/>
+          <Array as="points">
+            <mxPoint x="821.0" y="536.0"/>
+            <mxPoint x="755.0" y="536.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="637.0" y="536.0"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cb0" parent="0:2:0" source="-4221c697:1a2563f0626:-7d24" target="-4221c697:1a2563f0626:-7d1f" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="731.0" y="470.0"/>
+          <Array as="points">
+            <mxPoint x="595.0" y="470.0"/>
+            <mxPoint x="595.0" y="486.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="531.0" y="500.3333333333333"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7caf" parent="0:2:0" source="-4221c697:1a2563f0626:-7d21" target="-4221c697:1a2563f0626:-7d1e" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="731.0" y="536.0"/>
+          <Array as="points">
+            <mxPoint x="595.0" y="536.0"/>
+            <mxPoint x="595.0" y="500.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="531.0" y="485.6666666666667"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cae" parent="0:2:0" source="-4221c697:1a2563f0626:-7d1d" target="-4221c697:1a2563f0626:-7d6b" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="573.0" y="493.0"/>
+          <Array as="points">
+            <mxPoint x="312.0" y="493.0"/>
+            <mxPoint x="312.0" y="75.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="332.0" y="61.333333333333336"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cad" parent="0:2:0" source="-4221c697:1a2563f0626:-7d5d" target="-4221c697:1a2563f0626:-7d02" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="883.0" y="67.0"/>
+          <Array as="points">
+            <mxPoint x="1068.0" y="68.0"/>
+            <mxPoint x="1068.0" y="151.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="1140.0" y="151.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cac" parent="0:2:0" source="-4221c697:1a2563f0626:-7d4e" target="-4221c697:1a2563f0626:-7ce7" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="895.0" y="240.0"/>
+          <Array as="points">
+            <mxPoint x="893.0" y="279.0"/>
+            <mxPoint x="1116.0" y="279.0"/>
+            <mxPoint x="1116.0" y="275.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="1140.0" y="274.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+      <ExplicitLink id="-4221c697:1a2563f0626:-7cab" parent="0:2:0" source="-4221c697:1a2563f0626:-7d2e" target="-4221c697:1a2563f0626:-7ccc" style="strokeColor=#222222;strokeWidth=1;endArrow=none" value="" description="">
+        <mxGeometry as="geometry">
+          <mxPoint as="sourcePoint" x="989.0" y="324.0"/>
+          <Array as="points">
+            <mxPoint x="1068.0" y="324.0"/>
+            <mxPoint x="1068.0" y="349.0"/>
+          </Array>
+          <mxPoint as="targetPoint" x="1140.0" y="348.5"/>
+        </mxGeometry>
+      </ExplicitLink>
+    </root>
+  </mxGraphModel>
+  <mxCell as="defaultParent" id="0:2:0" parent="0:1:0"/>
+</XcosDiagram>
